@@ -88,22 +88,6 @@ Exemplo de JSON:
 - `idade` não pode ser negativa.
 - Em qualquer violação, a API responde `422`.
 
-## Prints do `/docs`
-
-> Substitua pelos seus prints (salve as imagens na pasta `prints/`).
-
-### Rotas no Swagger
-![Rotas](prints/rotas.png)
-
-### POST - cadastro (201)
-![POST](prints/post-201.png)
-
-### POST - validação (422)
-![422](prints/post-422.png)
-
-### GET - listagem com filtro e paginação (200)
-![GET](prints/get-lista.png)
-
 ### GET por id inexistente (404)
 ![404](prints/get-404.png)
 
