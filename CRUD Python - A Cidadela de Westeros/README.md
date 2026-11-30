@@ -13,9 +13,9 @@ API REST para cadastrar, consultar, atualizar e remover personagens de Westeros,
 1. Clone o repositório e entre na pasta do projeto:
 
    ```bash
-   git clone <URL-DO-REPOSITORIO>
-   cd <NOME-DA-PASTA>
-   ```
+   git clone https://github.com/joaodutraramires-glitch/GC_IA_Dados_2026.git
+   cd "GC_IA_Dados_2026/CRUD Python - A Cidadela de Westeros"
+
 
 2. (Opcional) Crie e ative um ambiente virtual:
 
